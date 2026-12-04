@@ -1,0 +1,87 @@
+/* Element Selector */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #eef2f7;
+    margin: 0;
+    padding: 0;
+}
+
+/* Header */
+header {
+    background-color: #172c51;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* ID Selector */
+#course {
+    background-color: white;
+    margin: 30px;
+    padding: 25px;
+    border: 2px solid #172c51;
+    border-radius: 10px;
+}
+
+/* Class Selector */
+.course-info {
+    text-align: center;
+}
+
+/* Image */
+img {
+    border: 3px solid #172c51;
+    border-radius: 8px;
+}
+
+/* List */
+ul, ol {
+    text-align: left;
+    margin: 20px;
+}
+
+/* Table */
+table {
+    width: 80%;
+    margin: 20px auto;
+    border-collapse: collapse;
+}
+
+th, td {
+    border: 1px solid black;
+    padding: 12px;
+}
+
+th {
+    background-color: #172c51;
+    color: white;
+}
+
+td {
+    background-color: #e5ecf5;
+}
+
+/* Link */
+a {
+    color: blue;
+    text-decoration: none;
+    display: inline-block;
+    padding: 8px;
+}
+
+/* Display Properties */
+h3 {
+    display: block;
+}
+
+b {
+    display: inline;
+}
+
+/* Footer */
+footer {
+    background-color: #172c51;
+    color: white;
+    text-align: center;
+    padding: 12px;
+}

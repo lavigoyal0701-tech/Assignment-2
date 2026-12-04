@@ -1,0 +1,73 @@
+/* Element Selector */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f4f8;
+    margin: 0;
+    padding: 0;
+}
+
+/* Header */
+header {
+    background-color: #243b55;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Navigation */
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+    display: inline-block;
+}
+
+/* ID Selector */
+#profile {
+    background-color: white;
+    width: 60%;
+    height: auto;
+    margin: 30px auto;
+    padding: 25px;
+    border: 2px solid #243b55;
+    text-align: center;
+    border-radius: 10px;
+}
+
+/* Image */
+img {
+    border-radius: 50%;
+    border: 3px solid #243b55;
+}
+
+/* Class Selector */
+.skills, .goals {
+    background-color: white;
+    margin: 20px;
+    padding: 20px;
+    border: 1px solid gray;
+    border-radius: 8px;
+}
+
+/* Display Properties */
+li {
+    display: block;
+    margin: 10px;
+}
+
+h3 {
+    display: inline-block;
+    color: #243b55;
+}
+
+nav a {
+    display: inline;
+}
+
+/* Footer */
+footer {
+    background-color: #243b55;
+    color: white;
+    text-align: center;
+    padding: 12px;
+}
